@@ -1,0 +1,10 @@
+.todo-list table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.todo-list th,
+.todo-list td {
+    padding: 8px;
+    text-align: center;;
+}
